@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель | Умелые ручки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="web.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="web.html" class="logo">Умелые ручки</a>
+                <ul class="nav-menu">
+                    <li><a href="web.html#home">Главная</a></li>
+                    <li><a href="catalog/web.html">Каталог</a></li>
+                    <li><a href="web.html#about">О нас</a></li>
+                    <li><a href="web.html#contacts">Контакты</a></li>
+                </ul>
+                <div class="admin-icon active">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="admin-hero">
+            <div class="container">
+                <h1 class="admin-title">Админ-панель</h1>
+                <p class="admin-subtitle">Управление товарами каталога</p>
+                <button class="admin-logout" id="logoutBtn">
+                    <i class="fas fa-sign-out-alt"></i> Выйти
+                </button>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <div class="container">
+                <div class="admin-grid">
+                    <div class="admin-card">
+                        <div class="admin-card-header">
+                            <i class="fas fa-plus-circle"></i>
+                            <h2>Добавить товар</h2>
+                        </div>
+                        <form id="addProductForm" class="admin-form">
+                            <div class="form-group">
+                                <label for="productName">Название товара *</label>
+                                <input type="text" id="productName" required placeholder="Введите название">
+                            </div>
+                            <div class="form-group">
+                                <label for="productCategory">Категория *</label>
+                                <select id="productCategory" required>
+                                    <option value="">Выберите категорию</option>
+                                    <option value="soap">Мыло</option>
+                                    <option value="candles">Свечи</option>
+                                    <option value="brooches">Броши к 9 Мая</option>
+                                    <option value="xmas">Новогодние товары</option>
+                                    <option value="epoxy">Эпоксидные изделия</option>
+                                    <option value="gifts">Подарочные наборы</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="productDescription">Описание *</label>
+                                <textarea id="productDescription" rows="4" required placeholder="Опишите товар"></textarea>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="productPrice">Цена (₽) *</label>
+                                    <input type="number" id="productPrice" required placeholder="Например: 350">
+                                </div>
+                                <div class="form-group">
+                                    <label for="productImage">URL изображения</label>
+                                    <input type="url" id="productImage" placeholder="https://example.com/image.jpg">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="productImageFile">Или загрузить изображение</label>
+                                <input type="file" id="productImageFile" accept="image/*">
+                            </div>
+                            <button type="submit" class="btn-submit">
+                                <i class="fas fa-save"></i> Добавить товар
+                            </button>
+                        </form>
+                        <div id="adminMessage" class="admin-message"></div>
+                    </div>
+
+                    <div class="admin-card">
+                        <div class="admin-card-header">
+                            <i class="fas fa-list"></i>
+                            <h2>Список товаров</h2>
+                        </div>
+                        <div class="products-list" id="productsList">
+                            <div class="loading">Загрузка...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__bottom">
+                <p>© 2026 Умелые ручки. Админ-панель</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="admin.js"></script>
+</body>
+</html>

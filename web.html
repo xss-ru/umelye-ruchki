@@ -1,0 +1,240 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Умелые ручки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">Умелые ручки</div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="catalog/web.html">Каталог</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+                <div class="admin-icon" id="adminIcon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="login-modal" id="loginModal">
+        <div class="login-modal-content">
+            <div class="login-modal-header">
+                <h3>Вход в админ-панель</h3>
+                <button class="login-modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="login-modal-body">
+                <div class="login-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="loginEmail" placeholder="Email" required autocomplete="off">
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-key"></i>
+                        <input type="password" id="loginPassword" placeholder="Пароль" required>
+                    </div>
+                    <div class="error-message" id="loginError"></div>
+                    <button type="submit" class="login-btn">Войти</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero__grid">
+                    <div class="hero__content">
+                        <h1 class="hero__title">
+                            Тепло и нежность,<br>
+                            <span class="hero__title--accent">созданные с душой</span>
+                        </h1>
+                        <div class="hero__features">
+                            <div class="hero__feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Авторские свечи ручной работы из натурального воска</span>
+                            </div>
+                            <div class="hero__feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Уникальные брелоки из дерева и эпоксидной смолы</span>
+                            </div>
+                            <div class="hero__feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Каждый предмет создан с любовью и вниманием к деталям</span>
+                            </div>
+                        </div>
+                        <div class="hero__cta">
+                            <a href="catalog/web.html" class="btn">Перейти в каталог</a>
+                            <p class="hero__cta-text">Подарите себе и близким частичку тепла</p>
+                        </div>
+                    </div>
+                    <div class="hero__image">
+                        <img src="https://avatars.mds.yandex.net/i?id=9f55629527f0eb83b6c1b714b5930920_l-5233610-images-thumbs&n=13" alt="Ароматические свечи ручной работы">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories" id="catalog">
+            <div class="container">
+                <h2 class="section-title">Категории товаров</h2>
+                <div class="categories__grid" id="categoriesGrid">
+                </div>
+            </div>
+        </section>
+
+        <section class="slider-section">
+            <div class="container">
+                <div class="slider-container">
+                    <div class="slider-track" id="sliderTrack">
+                    </div>
+                    <div class="slider-dots" id="sliderDots">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-advantages">
+            <div class="container">
+                <h2 class="section-title">Преимущества нашей продукции</h2>
+                <div class="product-advantages__grid">
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Натуральные материалы</h3>
+                        <p>Только экологичный соевый воск, дерево и безопасные красители</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Уникальный дизайн</h3>
+                        <p>Каждое изделие создается в единственном экземпляре</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Ручная работа</h3>
+                        <p>В каждое изделие вложена частичка души мастера</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h3>Подарочная упаковка</h3>
+                        <p>Красивая упаковка для каждого заказа</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Долговечность</h3>
+                        <p>Свечи горят равномерно, брелоки не теряют цвет</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Поддержка 24/7</h3>
+                        <p>Всегда на связи с вами</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about__grid">
+                    <div class="about__content">
+                        <h2 class="about__title">О нас</h2>
+                        <p class="about__text about__text--accent">
+                            Мастерская тепла и света в нашем детском доме-интернате
+                        </p>
+                        <p class="about__text">
+                            В стенах нашего детского дома-интерната открылась новая творческая мастерская, ставшая пространством возможностей для наших воспитанников. Это место, где дети с ограниченными возможностями здоровья не просто проводят время, а осваивают важное и увлекательное ремесло, которое поможет им в будущей самореализации.
+                        </p>
+                        <p class="about__text">
+                            Основное направление нашей мастерской — изготовление декоративного мыла и авторских свечей. Под руководством заботливых наставников ребята учатся работать с различными материалами, создавать уникальные формы, сочетать цвета и ароматы. Каждый процесс — от плавления основы до финальной упаковки — выполняется детьми самостоятельно, развивая их моторику, внимательность и художественный вкус.
+                        </p>
+                        <p class="about__text about__text--highlight">
+                            Мы мечтаем о том, чтобы эти замечательные работы нашли своих покупателей. Приобретая наше душистое мыло или уютные свечи, вы поддерживаете стремление детей к самостоятельности и дарите им веру в собственные силы.
+                        </p>
+                    </div>
+                    <div class="about__image">
+                        <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Творческая мастерская" class="about__video">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <div class="footer-logo">
+                        <span class="footer-logo-text">Умелые ручки</span>
+                    </div>
+                    <p class="footer__about">
+                        Мастерская душевных подарков. Свечи и брелоки ручной работы с любовью к каждой детали.
+                    </p>
+                </div>
+                <div class="footer__col">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#">Оплата и доставка</a></li>
+                        <li><a href="#">Качество продукции</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Каталог</h4>
+                    <ul>
+                        <li><a href="catalog/web.html">Ароматические свечи</a></li>
+                        <li><a href="catalog/web.html">Свечи в гипсе</a></li>
+                        <li><a href="catalog/web.html">Брелоки из дерева</a></li>
+                        <li><a href="catalog/web.html">Брелоки с эпоксидной смолой</a></li>
+                        <li><a href="catalog/web.html">Подарочные наборы</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone-alt"></i> +7 (999) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@umelyeruchki.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Мастеров, д. 7</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Умелые ручки. Все права защищены.</p>
+                <p><a href="#">Политика конфиденциальности</a> | <a href="#">Согласие на обработку персональных данных</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="web.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог | Умелые ручки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../web.css">
+    <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="../web.html" class="logo">Умелые ручки</a>
+                <ul class="nav-menu">
+                    <li><a href="../web.html#home">Главная</a></li>
+                    <li><a href="web.html">Каталог</a></li>
+                    <li><a href="../web.html#about">О нас</a></li>
+                    <li><a href="../web.html#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-hero">
+            <div class="container">
+                <h1 class="catalog-title">Наши изделия</h1>
+                <p class="catalog-subtitle">Каждая вещь создана с любовью нашими мастерами</p>
+            </div>
+        </section>
+
+        <section class="catalog-section">
+            <div class="container">
+                <div class="culture-tabs" id="categoryTabs">
+                    <button class="tab-btn active" data-category="all">Все изделия</button>
+                    <button class="tab-btn" data-category="soap">Мыло</button>
+                    <button class="tab-btn" data-category="candles">Свечи</button>
+                    <button class="tab-btn" data-category="brooches">Броши к 9 Мая</button>
+                    <button class="tab-btn" data-category="xmas">Новогодние товары</button>
+                    <button class="tab-btn" data-category="epoxy">Эпоксидные изделия</button>
+                    <button class="tab-btn" data-category="gifts">Подарочные наборы</button>
+                </div>
+
+                <div class="products-grid" id="productsGrid">
+                    <div class="loading">Загрузка товаров...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <div class="footer-logo">
+                        <span class="footer-logo-text">Умелые ручки</span>
+                    </div>
+                    <p class="footer__about">
+                        Мастерская душевных подарков. Свечи и брелоки ручной работы с любовью к каждой детали.
+                    </p>
+                </div>
+                <div class="footer__col">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="../web.html#about">О нас</a></li>
+                        <li><a href="#">Оплата и доставка</a></li>
+                        <li><a href="#">Качество продукции</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Каталог</h4>
+                    <ul>
+                        <li><a href="web.html">Мыло</a></li>
+                        <li><a href="web.html">Свечи</a></li>
+                        <li><a href="web.html">Броши к 9 Мая</a></li>
+                        <li><a href="web.html">Новогодние товары</a></li>
+                        <li><a href="web.html">Эпоксидные изделия</a></li>
+                        <li><a href="web.html">Подарочные наборы</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone-alt"></i> +7 (999) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@umelyeruchki.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Мастеров, д. 7</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Умелые ручки. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="catalog.js"></script>
+</body>
+</html>

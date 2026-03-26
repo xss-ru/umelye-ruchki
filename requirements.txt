@@ -1,0 +1,2 @@
+# Dependencies for Umelye Ruchki website
+# No external dependencies needed - using Python standard library only
